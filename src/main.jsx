@@ -9,7 +9,7 @@ import "./styles/home.css"
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/odin-shopping-cart">
       <App />
     </BrowserRouter>
   </StrictMode>,
